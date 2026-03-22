@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>enter a number</p>
+    <input type="number" id="num1">
+    <button onclick="chekevenorodd()">chek</button>
+    <p id="reslut"></p>
+    <script>
+        function chekevenorodd()
+        {
+            var n=parseInt(document.getElementById("num1").value)
+            if(n%2===0)
+             {
+                document.getElementById("reslut").textContent="the number is even"
+             }
+             else{
+                document.getElementById("reslut").textContent="the number is odd"
+             }
+        }
+    </script>
+</body>
+</html>
